@@ -1,4 +1,4 @@
-# notes-lessons-from-ai-talks
+# Notes and lessons from my interactions with AI agents
 
 Personal knowledge base of notes and lessons that came out of conversations with AI agents
 while coding, debugging, or researching software development topics.
