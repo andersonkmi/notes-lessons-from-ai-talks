@@ -8,26 +8,23 @@ in the middle of real work so it can be reviewed, expanded, and revisited later.
 
 ## Topics
 
-Lessons are grouped by topic, one lowercase directory per topic. The list grows as new subjects
-come up. It is not limited to the examples below.
+Lessons are grouped by topic, one lowercase directory per topic. Each topic has its own
+`README.md` listing its lessons. The list grows as new subjects come up. It is not limited to the
+examples below.
 
 | Topic | Description |
 |---|---|
-| [java](java/) | Java language features, the JDK, idioms and patterns |
+| [java](java/README.md) | Java language features, the JDK, idioms and patterns |
 
 Possible future topics: system design, cloud infrastructure, databases, AI development,
 networking, security, testing, DevOps, tooling, and so on.
-
-## Index
-
-### java
-- [Functional Interfaces and Retry: Passing Behavior as a Parameter](java/java-functional-interfaces-and-retry.md)
-- [Generic Exceptions in Functional Interfaces: `VoidCallable<E extends Exception>`](java/java-generic-exceptions-in-functional-interfaces.md)
 
 ## Conventions
 
 - **Directories**: one per topic, lowercase, hyphen-separated for multiple words
   (e.g. `system-design/`, `cloud-infrastructure/`, `databases/`, `ai-development/`).
+- **Topic README**: every topic directory has a `README.md` with a short description, a link
+  back to this file, and the list of lessons in that topic.
 - **File names**: lowercase, hyphen-separated, prefixed with the topic
   (e.g. `java/java-functional-interfaces-and-retry.md`).
 - **Structure of a lesson**:
@@ -36,8 +33,8 @@ networking, security, testing, DevOps, tooling, and so on.
   3. Short numbered sections with explanations, code samples, and comparison tables.
   4. Pointers for going deeper (docs, articles, books) where useful.
 - **Cross-linking**: use relative links between lessons so they work on GitHub.
-- **Index**: add every new lesson to the [Index](#index) above, and every new topic directory
-  to the [Topics](#topics) table.
+- **Index**: add every new lesson to its topic's `README.md`, and every new topic directory
+  to the [Topics](#topics) table above.
 
 ## Disclaimer
 
