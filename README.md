@@ -14,6 +14,7 @@ examples below.
 
 | Topic | Description |
 |---|---|
+| [cpp](cpp/README.md) | C++ language features, the standard library and modern C++ idioms |
 | [java](java/README.md) | Java language features, the JDK, idioms and patterns |
 | [sre](sre/README.md) | Site reliability engineering: SLOs, monitoring and alerting |
 
