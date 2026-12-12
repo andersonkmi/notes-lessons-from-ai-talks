@@ -15,6 +15,7 @@ examples below.
 | Topic | Description |
 |---|---|
 | [java](java/README.md) | Java language features, the JDK, idioms and patterns |
+| [sre](sre/README.md) | Site reliability engineering: SLOs, monitoring and alerting |
 
 Possible future topics: system design, cloud infrastructure, databases, AI development,
 networking, security, testing, DevOps, tooling, and so on.
